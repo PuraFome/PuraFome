@@ -10,12 +10,9 @@ Desenvolvo projetos e estudos em software, incluindo aplicações web, APIs e fe
 
 ## Projetos em destaque
 
-- [MeuRPG](https://github.com/PuraFome/meuRPG) — Aplicação para apoiar campanhas de D&D 5e, com fichas de personagens, sessões, mapas e regras documentadas.
+- [MeuRPG](https://github.com/PuraFome/meuRPG) — Projeto em desenvolvimento para apoiar campanhas de D&D 5e, com fichas de personagens, sessões, mapas e regras documentadas.
 - [API Finanças](https://github.com/PuraFome/trabalho-backend) — API REST para controle financeiro pessoal, com autenticação JWT, relatórios e instruções para executar com Docker ou localmente. [Documentação](https://purafome.github.io/trabalho-backend/)
-- [Fodinha](https://github.com/PuraFome/fodinha) — Jogo de cartas multiplayer feito em Flutter, com suporte descrito para partidas de 2 a 6 jogadores. O README também documenta o protocolo WebSocket e os passos para executar.
 - [Currículo online](https://github.com/PuraFome/curriculo) — Site responsivo em HTML, CSS e JavaScript, com alternância de idioma e tema e exportação para PDF. [Acessar o site](https://purafome.github.io/curriculo/)
-- [Meu Portfólio](https://github.com/PuraFome/Meu-Portifolio) — Monorepo em estágio MVP, com Angular, NestJS, Nx e Prisma. O README documenta o que já funciona e o que ainda está em desenvolvimento.
-
 ## Tecnologias
 
 Tecnologias e ferramentas presentes nos meus projetos:
